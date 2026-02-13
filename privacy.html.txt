@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Politique de Confidentialité - PharmaConseil Pi</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 40px; line-height: 1.6; }
+    h1, h2 { color: #4a148c; }
+    .section { margin-bottom: 30px; }
+    .lang { font-weight: bold; color: #2e7d32; }
+  </style>
+</head>
+<body>
+
+  <h1>Politique de Confidentialité – PharmaConseil Pi</h1>
+
+  <div class="section">
+    <span class="lang">🇫🇷 Version Française</span>
+    <h2>Introduction</h2>
+    <p>PharmaConseil Pi respecte la vie privée de ses utilisateurs. Cette politique explique comment nous collectons, utilisons et protégeons vos informations.</p>
+
+    <h2>Collecte des données</h2>
+    <ul>
+      <li>Nous collectons uniquement les informations nécessaires au bon fonctionnement de l’application (nom d’utilisateur, e-mail de contact, données de paiement en Pi).</li>
+      <li>Aucune donnée sensible n’est stockée sans votre consentement explicite.</li>
+    </ul>
+
+    <h2>Utilisation des données</h2>
+    <p>Les données servent uniquement à fournir nos services (paiements, communication, support). Elles ne sont jamais vendues ni partagées avec des tiers non autorisés.</p>
+
+    <h2>Sécurité</h2>
+    <p>Nous utilisons des mesures techniques et organisationnelles pour protéger vos informations. Vous êtes responsable de la confidentialité de vos identifiants Pi.</p>
+
+    <h2>Contact</h2>
+    <p>Pour toute question : <strong>pharmaconseilpi@gmail.com</strong></p>
+  </div>
+
+  <div class="section">
+    <span class="lang">🇬🇧 English Version</span>
+    <h2>Introduction</h2>
+    <p>PharmaConseil Pi values the privacy of its users. This policy explains how we collect, use, and protect your information.</p>
+
+    <h2>Data Collection</h2>
+    <ul>
+      <li>We only collect information necessary for the proper functioning of the app (username, contact email, Pi payment data).</li>
+      <li>No sensitive data is stored without your explicit consent.</li>
+    </ul>
+
+    <h2>Data Usage</h2>
+    <p>Data is used solely to provide our services (payments, communication, support). It is never sold or shared with unauthorized third parties.</p>
+
+    <h2>Security</h2>
+    <p>We apply technical and organizational measures to protect your information. You are responsible for keeping your Pi credentials confidential.</p>
+
+    <h2>Contact</h2>
+    <p>For any questions: <strong>pharmaconseilpi@gmail.com</strong></p>
+  </div>
+
+</body>
+</html>
